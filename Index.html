@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sale Ibrahim | Designer, Developer, Videographer</title>
+  <meta name="description" content="Portfolio of Sale Ibrahim - Graphic Designer, Web Developer, and Videographer based in Bamenda">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a href="#" class="logo">SI</a>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <nav id="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Work</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>I'm <span>Sale Ibrahim</span></h1>
+      <p>Graphic Designer · Web Developer · Videographer</p>
+      <p class="tagline">Crafting brands that look premium and perform.</p>
+      <a href="#portfolio" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>About Me</h2>
+        <p>I'm Sale Ibrahim, a multidisciplinary creative based in Bamenda. I help professionals and businesses build a strong digital identity through bold design, clean code, and cinematic video.</p>
+        <p>From brand identity to websites to promo videos — I bring your vision to life with a black, white & gold standard.</p>
+        <div class="skills">
+          <span>Brand Design</span><span>UI/UX</span><span>HTML/CSS</span><span>JavaScript</span><span>React</span><span>Premiere Pro</span>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800" alt="Sale Ibrahim Workspace" class="about-img">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section dark">
+    <div class="container">
+      <h2>What I Do</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Graphic Design</h3>
+          <p>Logos, brand kits, and social content with a luxury black, white & gold aesthetic.</p>
+        </div>
+        <div class="card">
+          <h3>Web Development</h3>
+          <p>Fast, responsive, modern websites that convert visitors into clients.</p>
+        </div>
+        <div class="card">
+          <h3>Videography</h3>
+          <p>Promo videos, reels, and edits with cinematic color grading and storytelling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2>Selected Work</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="video">Video</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item" data-category="design">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600" alt="Brand Design">
+          <h4>Luxury Brand Identity</h4>
+        </div>
+        <div class="portfolio-item" data-category="web">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=600" alt="Website">
+          <h4>Portfolio Website for Artist</h4>
+        </div>
+        <div class="portfolio-item" data-category="video">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=600" alt="Video Project">
+          <h4>Corporate Promo Video</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="video" class="section dark">
+    <div class="container">
+      <h2>Videography Reel</h2>
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Sale Ibrahim Showreel" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Let's Work Together</h2>
+      <p>Have a project? DM me and let's build something premium.</p>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Tell me about your project" rows="5" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <p id="form-msg"></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Sale Ibrahim. Designed & Developed by Sale Ibrahim.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
